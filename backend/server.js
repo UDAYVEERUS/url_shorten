@@ -52,7 +52,7 @@ app.post('/shorten', (req, res) => {
     if (urlStore.has(customAlias)) {
       return res.status(409).json({ error: 'Custom alias already taken' });
     }
-  }
+  } 
 
   // Check if same URL was shortened before
   for (let [code, data] of urlStore) {
